@@ -15,6 +15,6 @@ order-type-searchability
 
 2. type: Should be one of {*Text*, *MC*, *Dropdown*}. Text fields are displayed as text fields, and searched as "substring contains". MC is multiple choice. They are displayed as "__|__" separated values and searched as multitags input. Dropdown fields are searched as dropdowns.
 
-3. searchability: Should be one of {*Searchable*, *Passive*, *Hidden*}. Searchable fields are displayed in results and a field is also created for them on the search form. Passive fields are displayed but no field is created on the search form. Hidden fields are neither displayed nor searched. The are completely ignored.
+3. searchability: Should be one of {*Searchable*, *Passive*, *Hidden*}. Searchable fields are displayed in results and a field is also created for them on the search form. Passive fields are displayed but no field is created on the search form. Hidden fields are neither displayed nor searched. They are completely ignored.
 
 An example CSV file is included.

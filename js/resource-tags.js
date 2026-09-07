@@ -38,7 +38,7 @@ function append_search_field(field, container) {
             });
             break;
         case "Dropdown":
-            html = '<tr><td>{field_name}</td><td><select name="{name}" id="{name}" ></td></tr>'.format({
+            html = '<tr><td>{field_name}</td><td><select name="{name}" id="{name}" ></select></td></tr>'.format({
                 name: INPUT_PREFIX + field.name,
                 field_name: field.name
             });
@@ -94,7 +94,7 @@ function get_results_html(fields, data, results) {
             if (should_display(fields[j])) {
                 if (fields[j].name == 'Name') {
                     if (data[index][link_field])
-                        html += '<td><a href="{0}">{1}</td>'.format(data[index][link_field], data[index][j]);
+                        html += '<td><a href="{0}">{1}</a></td>'.format(data[index][link_field], data[index][j]);
                     continue;
                 }
                 switch (fields[j].type) {

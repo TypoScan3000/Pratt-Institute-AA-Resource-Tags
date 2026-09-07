@@ -20,7 +20,7 @@
  * 
  * searchability: Should be one of {Searchable, Passive, Hidden}. Searchable fields are displayed in results
  * and a field is also created for them on the search form. Passive fields are displayed but no field is
- * created on the search form. Hidden fields are neither displayed nor searched. The are completely ignored.
+ * created on the search form. Hidden fields are neither displayed nor searched. They are completely ignored.
  * 
  * An example CSV file is included.
  * 
